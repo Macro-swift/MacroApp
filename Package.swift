@@ -14,9 +14,9 @@ let package = Package(
   
   dependencies: [
     .package(url: "https://github.com/Macro-swift/Macro.git",
-             from: "1.0.46"),
+             from: "1.0.74"),
     .package(url: "https://github.com/Macro-swift/MacroExpress.git",
-             from: "1.0.46")
+             from: "1.0.74")
   ],
   
   targets: [
